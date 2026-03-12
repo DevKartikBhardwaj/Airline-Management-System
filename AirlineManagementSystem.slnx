@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BAL/BAL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+  <Project Path="UI/UI.csproj" />
+  <Project Path="Utility/Utility.csproj" />
+</Solution>
